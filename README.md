@@ -8,12 +8,13 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 18 October 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 21 October 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
 - [Cloud](#cloud)
 - [AI & LLM APIs](#ai--llm-apis)
+- [GPUs & AI Infrastructure](#gpus--ai-infrastructure)
 
 ## Cloud
 
@@ -59,6 +60,19 @@
 | [OpenRouter for Startups](https://openrouter.ai/startups)                                   | Up to $3,000 in inference credits plus 0% fees for 12 months                 | Pre-Series B AI-native startups referred by an approved partner; under $500 prior spend       | Via partner                 | Global |
 | [Murf Startup Incubator Program](https://murf.ai/startup-program)                           | $1,500 in API credits for 3 months                                           | Incorporated under 10 years ago; fewer than 100 employees; functioning website                | Apply online                | Global |
 | [Resemble AI Builder's Grant](https://www.resemble.ai/start/builders-grant-startup-program) | $500 to $30,000 in credits, valid for 12 months                              | Under 50 employees or building a new product with its detection; not a paid customer          | Apply online                | Global |
+
+## GPUs & AI Infrastructure
+
+| Program                                                                        | Offer                                                                         | Eligibility                                                                                  | How                         | Region |
+| ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | --------------------------- | ------ |
+| [NVIDIA Inception](https://www.nvidia.com/en-us/startups/)                     | Varies; free program with cloud credits from NVIDIA and partners              | AI startups at any funding stage; no fees, deadlines or cohorts                              | Apply online                | Global |
+| [Modal for Startups](https://modal.com/startups)                               | Varies; one-time credits valid for 1 year                                     | New to Modal; Seed to Series A backed by a partner VC or with over $1M in VC funding         | Apply online or via partner | Global |
+| [Runpod Startup Program](https://www.runpod.io/startup-program)                | $1K (raised under $1M) or $5K via verified VC; bonus credits on commits       | Startups with a real GPU workload; tiers based on funding raised                             | Apply online or via partner | Global |
+| [Nebius for Startups](https://nebius.com/startups)                             | Up to $50,000 in credits for Nebius AI Cloud or Token Factory                 | Raised $5M or more from an approved venture partner                                          | Via partner                 | Global |
+| [fal for Startups](https://fal.ai/startups)                                    | $1,000-$5,000 (Startup Program); up to $50,000 via YC or a16z deals           | Direct program: Europe/Asia generative media startups with traction; YC, a16z, EF portfolios | Apply online or via partner | Global |
+| [Together AI Startup Accelerator](https://www.together.ai/startup-accelerator) | Up to $15K, $30K or $50K in platform credits by funding tier                  | AI startups; tiers: up to $5M, $5M-$10M, or over $10M raised                                 | Apply online                | Global |
+| [Vast.ai Startup Program](https://vast.ai/startup)                             | Varies; dollar-for-dollar credit match on compute spend up to an approved cap | Startups running or building production AI workloads with committed spend                    | Apply online                | Global |
+| [Neysa AI Velocity Program](https://neysa.ai/startup-program/)                 | Varies; milestone-linked credits for 3 months, then 18 months of rebates      | Raised over $5M; revenue-generating; GPU-dependent AI product ready for production           | Apply online                | Global |
 
 ## Contributing
 
