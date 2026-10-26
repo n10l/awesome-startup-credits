@@ -8,13 +8,14 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 21 October 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 26 October 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
 - [Cloud](#cloud)
 - [AI & LLM APIs](#ai--llm-apis)
 - [GPUs & AI Infrastructure](#gpus--ai-infrastructure)
+- [Hosting & Deploy](#hosting--deploy)
 
 ## Cloud
 
@@ -73,6 +74,14 @@
 | [Together AI Startup Accelerator](https://www.together.ai/startup-accelerator) | Up to $15K, $30K or $50K in platform credits by funding tier                  | AI startups; tiers: up to $5M, $5M-$10M, or over $10M raised                                 | Apply online                | Global |
 | [Vast.ai Startup Program](https://vast.ai/startup)                             | Varies; dollar-for-dollar credit match on compute spend up to an approved cap | Startups running or building production AI workloads with committed spend                    | Apply online                | Global |
 | [Neysa AI Velocity Program](https://neysa.ai/startup-program/)                 | Varies; milestone-linked credits for 3 months, then 18 months of rebates      | Raised over $5M; revenue-generating; GPU-dependent AI product ready for production           | Apply online                | Global |
+
+## Hosting & Deploy
+
+| Program                                            | Offer                                                                   | Eligibility                                                                                    | How                         | Region |
+| -------------------------------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | --------------------------- | ------ |
+| [Vercel for Startups](https://vercel.com/startups) | Up to $30,000 in Flexible Commitment Amount plus Enterprise-tier access | Eligible startups, including portfolio companies of Vercel startup partners                    | Apply online or via partner | Global |
+| [Render for Startups](https://render.com/startups) | Up to $100,000 in credits for 1 year (Prototype tier $500)              | New customer; seed funding of $25K+; under 4 years old; Series A or earlier; raised under $50M | Apply online or via partner | Global |
+| [Fly.io for Startups](https://fly.io/startups/)    | Up to $15,000 in credits, valid for 1 year                              | Seed or Series A startups backed by a VC or accelerator; no prior Fly.io startup credits       | Apply online                | Global |
 
 ## Contributing
 
