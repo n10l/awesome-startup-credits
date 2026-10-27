@@ -8,7 +8,7 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 26 October 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 27 October 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
@@ -16,6 +16,8 @@
 - [AI & LLM APIs](#ai--llm-apis)
 - [GPUs & AI Infrastructure](#gpus--ai-infrastructure)
 - [Hosting & Deploy](#hosting--deploy)
+- [Databases & Backend](#databases--backend)
+- [Developer Tools](#developer-tools)
 
 ## Cloud
 
@@ -82,6 +84,47 @@
 | [Vercel for Startups](https://vercel.com/startups) | Up to $30,000 in Flexible Commitment Amount plus Enterprise-tier access | Eligible startups, including portfolio companies of Vercel startup partners                    | Apply online or via partner | Global |
 | [Render for Startups](https://render.com/startups) | Up to $100,000 in credits for 1 year (Prototype tier $500)              | New customer; seed funding of $25K+; under 4 years old; Series A or earlier; raised under $50M | Apply online or via partner | Global |
 | [Fly.io for Startups](https://fly.io/startups/)    | Up to $15,000 in credits, valid for 1 year                              | Seed or Series A startups backed by a VC or accelerator; no prior Fly.io startup credits       | Apply online                | Global |
+
+## Databases & Backend
+
+| Program                                                                  | Offer                                                                       | Eligibility                                                                                  | How                         | Region |
+| ------------------------------------------------------------------------ | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | --------------------------- | ------ |
+| [MongoDB for Startups](https://www.mongodb.com/solutions/startups)       | Up to $15,000 in MongoDB Atlas credits; amount depends on stage and partner | 7 years old or younger; Series B or earlier; building a single software product              | Apply online or via partner | Global |
+| [Databricks for Startups](https://www.databricks.com/product/startups)   | Up to $200K in Databricks and Neon credits, valid for 12 months             | Self-funded (<$1M): up to $1,000 Neon credits; VC-backed ($1M+) or accelerator: higher tiers | Apply online or via partner | Global |
+| [ClickHouse Cloud Startup Program](https://clickhouse.com/startup-offer) | $5,000 in ClickHouse Cloud credits, valid for 12 months                     | In a selected partner's program; under 3 years old; pre-Series D; new to ClickHouse Cloud    | Via partner                 | Global |
+| [Aiven for Startups](https://aiven.io/startups)                          | $12,000 to $100,000 in Aiven credits over 12 months                         | Founded up to 7 years ago; pre-seed to Series B funding or partner affiliation               | Apply online or via partner | Global |
+| [Convex for Startups](https://www.convex.dev/startups)                   | Up to 1 year of Convex Professional free; 30% off usage fees up to $30k     | Pre-seed to Series A with under $3M raised; live website or MVP                              | Apply online                | Global |
+| [Algolia Startup Program](https://www.algolia.com/industries/startups)   | $10,000 in Algolia credits, valid for 12 months                             | Under 7 years old; raised less than $15M; not a previous or existing paid subscriber         | Apply online                | Global |
+| [Confluent for Startups](https://www.confluent.io/startups/)             | Free Confluent Cloud product credits for up to 1 year                       | Early-stage startups                                                                         | Apply online                | Global |
+| [Temporal Cloud for Startups](https://temporal.io/startup)               | $6,000 in Temporal Cloud credits                                            | Raised $30M or less within the last 3 years; Temporal Cloud account required                 | Apply online                | Global |
+| [Neo4j Startup Program](https://neo4j.com/startup-program/)              | Up to $20K in Aura credits                                                  | Series B or earlier; building a single product for many customers                            | Apply online                | Global |
+| [Pinecone for Startups](https://www.pinecone.io/startup-program/)        | Free Standard tier and Pro Support; usage credits and discounts vary        | Fewer than 100 employees; Series A or earlier                                                | Apply online                | Global |
+| [Zilliz for Startups](https://zilliz.com/zilliz-for-startups)            | Up to $10,000 in Zilliz Cloud credits, valid for 12 months                  | Founded in the last 3 years; Seed or later (Series A+ for the $10,000 tier); AI application  | Apply online                | Global |
+| [Qdrant for Startups](https://qdrant.tech/qdrant-for-startups/)          | 20% off Qdrant Cloud for the first year                                     | New Qdrant Cloud user; pre-seed to Series A, under 5 years old, under $5M raised             | Apply online                | Global |
+| [Prisma Startup Program](https://www.prisma.io/programs/startups)        | $10k in credits for Prisma database operations                              | Pre-seed to Series A, VC raised in last 12 months, founded in last 5 years; or $5k+ MRR      | Apply online                | Global |
+| [MotherDuck Startup Program](https://motherduck.com/startups/)           | 50% off: $16,000 of MotherDuck for an $8,000 annual commitment              | Under 20 employees; under $5M in VC funding; active website; not a paying customer           | Apply online                | Global |
+| [Sanity Startup Program](https://www.sanity.io/startups)                 | 1 year free on the Growth plan (value up to $9,000)                         | Fewer than 20 employees; under $5M raised; portfolio company of a participating partner      | Via partner                 | Global |
+
+## Developer Tools
+
+| Program                                                                                | Offer                                                                                | Eligibility                                                                                 | How                         | Region |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- | --------------------------- | ------ |
+| [GitHub for Startups](https://github.com/enterprise/startups)                          | $10,000 in GitHub credits for up to 12 months                                        | Affiliated with a program partner; outside funding up to Series B; new to GitHub Enterprise | Via partner                 | Global |
+| [JetBrains Startup Program](https://www.jetbrains.com/startups/)                       | 50% off up to 10 IDE and 10 team tool subscriptions over 5 years                     | Businesses established within the last five years; commercial licenses only                 | Apply online or via partner | Global |
+| [Atlassian for Startups](https://www.atlassian.com/software/startups)                  | Premium edition free for 12 months for up to 50 users                                | VC-funded or partner accelerator/incubator; raised up to US$10M; not a paid customer        | Apply online                | Global |
+| [GitLab for Startups](https://about.gitlab.com/solutions/startups/)                    | Free Ultimate for 1 year (up to 20 seats), then 50% off in year two                  | Pre-seed/Seed with up to $5M raised; Series A/B up to $20M get 50% off; new customers       | Apply online                | Global |
+| [Sentry for Startups](https://sentry.io/for/startups/)                                 | Up to $5,000 in credits, expiring after 12 months                                    | Founded in the last 2 years; raised less than $5M in VC; new to paying for Sentry           | Apply online                | Global |
+| [Datadog for Startups](https://www.datadoghq.com/partner/datadog-for-startups/)        | Up to $100k in credits for the first year                                            | Series A or earlier; new to Datadog; must apply through a referral partner                  | Via partner                 | Global |
+| [Retool for Startups](https://retool.com/startups)                                     | Free for 1 year (value up to $60K), then 25% off the following year                  | Raised under $10M; founded within 10 years; new customer on Team or Business plan           | Apply online                | Global |
+| [PagerDuty for Startups](https://www.pagerduty.com/startups/)                          | 6 months free: 20 seats, 20,000 events and 1,000 AI actions                          | New PagerDuty customer at Seed, Series A or Series B stage                                  | Apply online                | Global |
+| [Kiro Startup Credit Program](https://kiro.dev/startups/)                              | Up to 1 year of Kiro Pro+ credits for up to 2, 10 or 30 users (tiered)               | Early stage to Series A; AWS account; no active Activate credits; some countries excluded   | Apply online                | Global |
+| [Replit for Startups](https://replit.com/startups)                                     | Up to $25,000 in Replit credits (Select Partners); free year of Replit Pro otherwise | Venture-backed startups; $25K tier requires a Select Partner investor                       | Apply online or via partner | Global |
+| [Mux for Startups](https://www.mux.com/startups)                                       | $500 in credits, used within 1 year; more possible depending on investors            | Startups that are not existing Mux customers or prior credit recipients                     | Apply online                | Global |
+| [CircleCI for Startups](https://circleci.com/startup-program/)                         | Up to $20,000 in free compute credits; amount varies by stage and location           | Pre-Seed to Series A; founded within 5 years; accelerator/VC-backed or $500K+ raised        | Apply online                | Global |
+| [incident.io Startup Program](https://incident.io/industry/startups)                   | $1,500 off the Team plan; credits expire after 1 year                                | New incident.io customer with under 20 employees                                            | Apply online                | Global |
+| [Grafana Labs Startup Program](https://grafana.com/blog/grafana-labs-startup-program/) | Up to $100,000 in Grafana Cloud credits for 12 months                                | New Grafana Cloud customers; ideally under $10M raised and under 25 employees               | Apply online                | Global |
+| [Mintlify for Startups](https://www.mintlify.com/startups)                             | 50% off Mintlify Pro for 12 months                                                   | Founded in the past 2 years; raised under $2M                                               | Apply online                | Global |
+| [Svix for Startups](https://www.svix.com/startups/)                                    | $12,000 in Svix credits valid for 12 months; $50,000 for the current YC batch        | Incorporated in the last 3 years; raised no more than $7MM in total funding                 | Apply online                | Global |
 
 ## Contributing
 
