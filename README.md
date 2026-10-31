@@ -8,7 +8,7 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 27 October 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 31 October 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [Hosting & Deploy](#hosting--deploy)
 - [Databases & Backend](#databases--backend)
 - [Developer Tools](#developer-tools)
+- [Analytics & Product](#analytics--product)
 
 ## Cloud
 
@@ -125,6 +126,17 @@
 | [Grafana Labs Startup Program](https://grafana.com/blog/grafana-labs-startup-program/) | Up to $100,000 in Grafana Cloud credits for 12 months                                | New Grafana Cloud customers; ideally under $10M raised and under 25 employees               | Apply online                | Global |
 | [Mintlify for Startups](https://www.mintlify.com/startups)                             | 50% off Mintlify Pro for 12 months                                                   | Founded in the past 2 years; raised under $2M                                               | Apply online                | Global |
 | [Svix for Startups](https://www.svix.com/startups/)                                    | $12,000 in Svix credits valid for 12 months; $50,000 for the current YC batch        | Incorporated in the last 3 years; raised no more than $7MM in total funding                 | Apply online                | Global |
+
+## Analytics & Product
+
+| Program                                                      | Offer                                                                        | Eligibility                                                                | How                         | Region |
+| ------------------------------------------------------------ | ---------------------------------------------------------------------------- | -------------------------------------------------------------------------- | --------------------------- | ------ |
+| [PostHog for Startups](https://posthog.com/startups)         | $50,000 in credits for 12 months, plus $12,000 in partner perks              | Company under 2 years old, raised under $5M; company email domain required | Apply online                | Global |
+| [Mixpanel for Startups](https://mixpanel.com/startups)       | 1 year free on the Startup Plan (1B events, 1M session replays)              | Meet company age and funding limits; no prior paid plan or Mixpanel offer  | Apply online or via partner | Global |
+| [Amplitude for Startups](https://amplitude.com/startups)     | 1 year of Growth plan free (up to 100M events/month); 40% off Plus in year 2 | Fewer than 20 employees and less than $10M raised                          | Apply online or via partner | Global |
+| [Statsig Startup Program](https://www.statsig.com/startups)  | $50,000 in credits and 1B events; Enterprise tier for 12 months              | Founded less than 5 years ago; raised less than $50M                       | Apply online                | Global |
+| [CleverTap Leap](https://clevertap.com/leap/)                | Varies (discount on Core plan and add-ons)                                   | New CleverTap Core account; no previous CleverTap discounts or credits     | Apply online or via partner | Global |
+| [Lightdash for Startups](https://www.lightdash.com/startups) | 50% off Lightdash Cloud or Pro for 12 months (up to $18,000 in credits)      | Company less than 5 years old with less than $7.5M in funding              | Apply online                | Global |
 
 ## Contributing
 
