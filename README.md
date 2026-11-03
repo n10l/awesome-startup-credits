@@ -8,7 +8,7 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 31 October 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 3 November 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
@@ -19,6 +19,8 @@
 - [Databases & Backend](#databases--backend)
 - [Developer Tools](#developer-tools)
 - [Analytics & Product](#analytics--product)
+- [Design & Productivity](#design--productivity)
+- [Communication & Support](#communication--support)
 
 ## Cloud
 
@@ -137,6 +139,41 @@
 | [Statsig Startup Program](https://www.statsig.com/startups)  | $50,000 in credits and 1B events; Enterprise tier for 12 months              | Founded less than 5 years ago; raised less than $50M                       | Apply online                | Global |
 | [CleverTap Leap](https://clevertap.com/leap/)                | Varies (discount on Core plan and add-ons)                                   | New CleverTap Core account; no previous CleverTap discounts or credits     | Apply online or via partner | Global |
 | [Lightdash for Startups](https://www.lightdash.com/startups) | 50% off Lightdash Cloud or Pro for 12 months (up to $18,000 in credits)      | Company less than 5 years old with less than $7.5M in funding              | Apply online                | Global |
+
+## Design & Productivity
+
+| Program                                                              | Offer                                                                                | Eligibility                                                                                    | How                         | Region |
+| -------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- | --------------------------- | ------ |
+| [Notion for Startups](https://www.notion.com/startups)               | Up to 6 months free on the Business plan with Notion AI (worth up to $12,000)        | Non-paying customers under 100 employees; 6 months requires a select startup partner           | Apply online or via partner | Global |
+| [Miro Startup Program](https://miro.com/startups/)                   | Up to 6 months free of Business + AI (worth up to $12,000); up to 25% off Enterprise | Non-paying customers under 100 employees; 6 months via partner; Enterprise offer for VC-backed | Apply online or via partner | Global |
+| [Linear for Startups](https://linear.app/startups)                   | Varies                                                                               | Affiliated with an official Linear partner; non-paying user; fewer than 50 employees           | Via partner                 | Global |
+| [Asana for Startups](https://asana.com/startups)                     | Varies (discount on the first 12 months of an annual plan)                           | Series A or earlier; new or free-plan users; discount code from a partner                      | Via partner                 | Global |
+| [Framer for Startups](https://www.framer.com/startups/)              | 1 year of Framer Pro free (saves $360); select startups get 50,000 agent credits     | Pre-seed or seed; new to Framer; backed by a Framer-approved partner                           | Via partner                 | Global |
+| [Whimsical for Startups](https://whimsical.com/startups)             | Free Pro plan for 3–6 months                                                         | Backed by a Whimsical partner; new to Whimsical; fewer than 50 employees                       | Via partner                 | Global |
+| [Make Startup Program](https://www.make.com/startup-program)         | Teams plan free for up to 6 months (80K operations/month), then 50% off for 3 months | Raised up to $5M; new Make customer; company email and website                                 | Apply online                | Global |
+| [Arcade for Startups](https://www.arcade.software/startups)          | 6 months of AI Video Pro free                                                        | Pre-seed to Series A, under $15M raised; 25 people or fewer; VC- or accelerator-backed         | Apply online                | Global |
+| [Shortcut for Startups](https://www.shortcut.com/startups/)          | 12 months free on the Business plan                                                  | Pre-Series A, under $10M raised; fewer than 50 employees; under 5 years old; new customer      | Apply online                | Global |
+| [Superhuman Mail for Startups](https://superhuman.com/mail/startups) | 1 year free on the Business plan for up to 5 seats                                   | Raised no more than $10M; fewer than 50 employees; approved startup partner; new customer      | Via partner                 | Global |
+| [Plane for Startups](https://plane.so/startup-program)               | 6 months of Pro free for up to 25 seats (worth up to $2,000)                         | Independent company founded 3 years ago or less; up to $1.5M raised; new or Free plan          | Apply online                | Global |
+| [Teamwork for Startups](https://www.teamwork.com/startups/)          | All Teamwork.com products free for 1 year                                            | Based on time in business, revenue and employee numbers                                        | Apply online                | Global |
+
+## Communication & Support
+
+| Program                                                               | Offer                                                                                    | Eligibility                                                                                     | How                         | Region                        |
+| --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | --------------------------- | ----------------------------- |
+| [Intercom Early Stage Program](https://www.intercom.com/early-stage)  | 93% off year 1 plus 1 year of Fin free; 50% off year 2; 25% off year 3                   | Up to $10M in funding; fewer than 15 employees; not a current customer                          | Apply online or via partner | Global                        |
+| [Zendesk for Startups](https://www.zendesk.com/startups/)             | 6 months free (Professional Suite + Copilot); up to 2 years via partners                 | New customers with outside funding; under 10 years old; 50 or fewer employees (250 if referred) | Apply online or via partner | Global                        |
+| [Help Scout for Startups](https://www.helpscout.com/startups/)        | 6 months free                                                                            | New customer; incorporated tech startup under 2 years old; under $1M ARR                        | Apply online                | Global                        |
+| [Stream Maker Account](https://getstream.io/maker-account/)           | Free chat, feeds and video plans; $100 monthly AI moderation credit                      | 5 or fewer team members; under $10k monthly revenue; under $100k funding                        | Apply online                | Global                        |
+| [Plivo Startup Credits Program](https://www.plivo.com/startups/)      | Varies                                                                                   | Plivo account required; must select a partner fund in the application                           | Via partner                 | Global                        |
+| [Aircall for Startups](https://aircall.io/startups/)                  | 84% off Professional plan in year 1 (3 licenses, 1,000 AI voice minutes); 50% off year 2 | Fewer than 25 employees; VC or accelerator-backed; under $10M raised; new customer              | Apply online                | Global                        |
+| [LiveKit Startup Program](https://livekit.com/startups)               | $23K in infrastructure and inference credits, incl. Scale plan free for 12 months        | Under $5M raised, pre-Series A; fewer than 50 employees; voice, video or physical AI core       | Apply online                | Global                        |
+| [Plain for Startups](https://www.plain.com/startups)                  | 50% off the Horizon plan ($6k flat fee for 12 months, 10 seats)                          | VC-backed with up to $5M funding; support team of 10 or fewer; new customer                     | Apply online                | Global                        |
+| [Customer.io for Startups](https://customer.io/solutions/startups)    | Up to 12 months free, including up to 30,000 customer profiles                           | Raised less than $10M in total funding; never a Customer.io customer                            | Apply online or via partner | Global                        |
+| [Telnyx Startups Program](https://telnyx.com/startups-program)        | Up to $20k in credits for STT, TTS and LLM inference, usable for 6 months                | Raised $500k+ or generating revenue; working prototype or clear path to launch                  | Apply online                | Global                        |
+| [Infobip Startup Tribe](https://startups.infobip.com/)                | Varies                                                                                   | Any startup with a use case; existing Infobip customers not eligible                            | Apply online                | Global                        |
+| [Dialpad for Startups](https://www.dialpad.com/dialpad-for-startups/) | 10 free seats of Dialpad Connect and Meetings for life; ongoing discounts on add-ons     | Angel/VC-backed; up to 25 employees; listed accelerator or incubator partner; new customer      | Via partner                 | US, Canada, UK, Australia, NZ |
+| [MSG91 for Startups](https://msg91.com/startups)                      | 6 months of startup balance, e.g. 25,000 SMS or 4,00,000 emails per month                | New MSG91 users; company email domain; associated with a listed incubator or VC collaborator    | Via partner                 | India                         |
 
 ## Contributing
 
