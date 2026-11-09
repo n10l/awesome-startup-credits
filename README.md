@@ -8,7 +8,7 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 6 November 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 9 November 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
@@ -21,6 +21,7 @@
 - [Analytics & Product](#analytics--product)
 - [Design & Productivity](#design--productivity)
 - [Communication & Support](#communication--support)
+- [Sales & Marketing](#sales--marketing)
 
 ## Cloud
 
@@ -174,6 +175,16 @@
 | [Infobip Startup Tribe](https://startups.infobip.com/)                | Varies                                                                                   | Any startup with a use case; existing Infobip customers not eligible                            | Apply online                | Global                        |
 | [Dialpad for Startups](https://www.dialpad.com/dialpad-for-startups/) | 10 free seats of Dialpad Connect and Meetings for life; ongoing discounts on add-ons     | Angel/VC-backed; up to 25 employees; listed accelerator or incubator partner; new customer      | Via partner                 | US, Canada, UK, Australia, NZ |
 | [MSG91 for Startups](https://msg91.com/startups)                      | 6 months of startup balance, e.g. 25,000 SMS or 4,00,000 emails per month                | New MSG91 users; company email domain; associated with a listed incubator or VC collaborator    | Via partner                 | India                         |
+
+## Sales & Marketing
+
+| Program                                                                  | Offer                                                         | Eligibility                                                                           | How          | Region |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------ | ------ |
+| [HubSpot for Startups](https://www.hubspot.com/startups)                 | 90% off year 1 for Seed and Series A startups                 | Seed and Series A startups                                                            | Apply online | Global |
+| [Zoho for Startups](https://www.zoho.com/startups/)                      | Varies                                                        | Startups referred by Zoho ecosystem partners; new or free Zoho users                  | Via partner  | Global |
+| [Attio for Startups](https://attio.com/startups)                         | 80% off annual Pro plan in year 1, 30% off in year 2          | VC-backed or partner-affiliated; incorporated < 5 years ago; signed up within 90 days | Apply online | Global |
+| [Apollo for Startups](https://www.apollo.io/startups)                    | 50% off Basic or Professional plan for 1 year (up to 5 seats) | Under 20 employees, no Apollo subscription, affiliated with an ecosystem partner      | Via partner  | Global |
+| [Brevo Startups & VCs Program](https://www.brevo.com/partners/startups/) | Varies                                                        | Startups in partner VC, accelerator or incubator portfolios                           | Via partner  | Global |
 
 ## Contributing
 
