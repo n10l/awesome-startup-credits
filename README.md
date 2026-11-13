@@ -8,7 +8,7 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 9 November 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 13 November 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
@@ -22,6 +22,7 @@
 - [Design & Productivity](#design--productivity)
 - [Communication & Support](#communication--support)
 - [Sales & Marketing](#sales--marketing)
+- [Finance, Legal & Banking](#finance-legal--banking)
 
 ## Cloud
 
@@ -185,6 +186,15 @@
 | [Attio for Startups](https://attio.com/startups)                         | 80% off annual Pro plan in year 1, 30% off in year 2          | VC-backed or partner-affiliated; incorporated < 5 years ago; signed up within 90 days | Apply online | Global |
 | [Apollo for Startups](https://www.apollo.io/startups)                    | 50% off Basic or Professional plan for 1 year (up to 5 seats) | Under 20 employees, no Apollo subscription, affiliated with an ecosystem partner      | Via partner  | Global |
 | [Brevo Startups & VCs Program](https://www.brevo.com/partners/startups/) | Varies                                                        | Startups in partner VC, accelerator or incubator portfolios                           | Via partner  | Global |
+
+## Finance, Legal & Banking
+
+| Program                                                                                                | Offer                                                                               | Eligibility                                                            | How          | Region |
+| ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------ | ------ |
+| [Stripe Atlas](https://stripe.com/atlas)                                                               | US$200k+ in partner offers plus US$2.5k in Stripe product credits                   | Founders incorporating a US company (C corp or LLC) through Atlas      | Apply online | Global |
+| [Deel for Startups](https://www.deel.com/segments/startups/)                                           | Free US payroll for founders; first 5 seats free for venture-backed startups        | Free seats require at least $500k raised (verifiable on Crunchbase)    | Apply online | Global |
+| [Carta Launch](https://carta.com/equity-management/launch/)                                            | Free cap table plan for early-stage founders                                        | Early-stage founders setting up their first cap table                  | Apply online | Global |
+| [HDFC Bank StartUp BuildUp Program](https://www.hdfc.bank.in/current-accounts/startup-current-account) | AQB waived for first 4 quarters; up to 40% software savings via SmartBuy & BizDeals | Pvt Ltd, partnership, LLP or OPC incorporated within the last 10 years | Apply online | India  |
 
 ## Contributing
 
