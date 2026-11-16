@@ -8,7 +8,7 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 13 November 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 16 November 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
