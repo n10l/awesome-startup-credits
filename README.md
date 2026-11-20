@@ -8,7 +8,7 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 16 November 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 20 November 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
@@ -23,6 +23,7 @@
 - [Communication & Support](#communication--support)
 - [Sales & Marketing](#sales--marketing)
 - [Finance, Legal & Banking](#finance-legal--banking)
+- [Security & Compliance](#security--compliance)
 
 ## Cloud
 
@@ -195,6 +196,14 @@
 | [Deel for Startups](https://www.deel.com/segments/startups/)                                           | Free US payroll for founders; first 5 seats free for venture-backed startups        | Free seats require at least $500k raised (verifiable on Crunchbase)    | Apply online | Global |
 | [Carta Launch](https://carta.com/equity-management/launch/)                                            | Free cap table plan for early-stage founders                                        | Early-stage founders setting up their first cap table                  | Apply online | Global |
 | [HDFC Bank StartUp BuildUp Program](https://www.hdfc.bank.in/current-accounts/startup-current-account) | AQB waived for first 4 quarters; up to 40% software savings via SmartBuy & BizDeals | Pvt Ltd, partnership, LLP or OPC incorporated within the last 10 years | Apply online | India  |
+
+## Security & Compliance
+
+| Program                                                       | Offer                                                       | Eligibility                                                                         | How          | Region |
+| ------------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------------------------------- | ------------ | ------ |
+| [Auth0 for Startups](https://auth0.com/startups)              | 1 year of the B2B Professional plan free, up to 100,000 MAU | Venture-backed with under $5M raised; under $1M ARR; incorporated under 2 years ago | Apply online | Global |
+| [Clerk for Startups](https://clerk.com/startups)              | Varies                                                      | Up to 1 year after launch; up to $5 million in venture funding                      | Apply online | Global |
+| [Vanta for Startups](https://www.vanta.com/solutions/startup) | Varies                                                      | Early-stage companies; startup pricing available on request                         | Apply online | Global |
 
 ## Contributing
 
