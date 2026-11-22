@@ -8,7 +8,7 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 20 November 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 22 November 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
@@ -24,6 +24,7 @@
 - [Sales & Marketing](#sales--marketing)
 - [Finance, Legal & Banking](#finance-legal--banking)
 - [Security & Compliance](#security--compliance)
+- [Perks Marketplaces](#perks-marketplaces)
 
 ## Cloud
 
@@ -204,6 +205,16 @@
 | [Auth0 for Startups](https://auth0.com/startups)              | 1 year of the B2B Professional plan free, up to 100,000 MAU | Venture-backed with under $5M raised; under $1M ARR; incorporated under 2 years ago | Apply online | Global |
 | [Clerk for Startups](https://clerk.com/startups)              | Varies                                                      | Up to 1 year after launch; up to $5 million in venture funding                      | Apply online | Global |
 | [Vanta for Startups](https://www.vanta.com/solutions/startup) | Varies                                                      | Early-stage companies; startup pricing available on request                         | Apply online | Global |
+
+## Perks Marketplaces
+
+| Program                                                      | Offer                                                                   | Eligibility                                                     | How          | Region |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------- | --------------------------------------------------------------- | ------------ | ------ |
+| [Mercury Perks](https://mercury.com/perks)                   | 268 partner perks, e.g. $5k in AWS credits and 25% off Google Workspace | Mercury business banking customers                              | Apply online | US     |
+| [Ramp Partner Rewards](https://ramp.com/rewards)             | Over $350,000 in partner rewards                                        | Ramp customers; redeemed in the Ramp dashboard                  | Apply online | US     |
+| [Brex for Startups](https://www.brex.com/solutions/startups) | Over $350K in discounts and credits on AI and SaaS                      | Brex business account and card customers                        | Apply online | US     |
+| [Novo Perks](https://www.novo.co/perks)                      | More than $3,000 in savings on partner tools                            | Novo business checking customers                                | Apply online | US     |
+| [Razorpay Rize](https://razorpay.com/rize/)                  | 30+ deals worth ₹2 lakh; incorporation from ₹1,499 + govt fees          | Indian founders incorporating or running an early-stage startup | Apply online | India  |
 
 ## Contributing
 
