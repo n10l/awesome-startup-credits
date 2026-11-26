@@ -8,7 +8,7 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 22 November 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 26 November 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
@@ -25,6 +25,7 @@
 - [Finance, Legal & Banking](#finance-legal--banking)
 - [Security & Compliance](#security--compliance)
 - [Perks Marketplaces](#perks-marketplaces)
+- [Government & Regional](#government--regional)
 
 ## Cloud
 
@@ -215,6 +216,29 @@
 | [Brex for Startups](https://www.brex.com/solutions/startups) | Over $350K in discounts and credits on AI and SaaS                      | Brex business account and card customers                        | Apply online | US     |
 | [Novo Perks](https://www.novo.co/perks)                      | More than $3,000 in savings on partner tools                            | Novo business checking customers                                | Apply online | US     |
 | [Razorpay Rize](https://razorpay.com/rize/)                  | 30+ deals worth ₹2 lakh; incorporation from ₹1,499 + govt fees          | Indian founders incorporating or running an early-stage startup | Apply online | India  |
+
+## Government & Regional
+
+| Program                                                                                                                                                        | Offer                                                                                   | Eligibility                                                                                         | How             | Region             |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------- | ------------------ |
+| [Startup India DPIIT Recognition](https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html)                                     | 80-IAC tax holiday for 3 consecutive years out of the first 10 years                    | Pvt Ltd, LLP or partnership; turnover < ₹200 crore; ≤ 10 years old (DeepTech: ₹300 crore, 20 years) | Apply online    | India              |
+| [Credit Guarantee Scheme for Startups (CGSS)](https://www.ncgtc.in/en/product-details/CGSS/Credit-Guarantee%20Scheme%20for%20Start-ups%20(CGSS))               | Credit guarantee up to ₹20 crore per borrower                                           | DPIIT-recognised startups borrowing from member banks, NBFCs or SEBI-registered AIFs                | Via partner     | India              |
+| [Scheme for Facilitating Startups Intellectual Property Protection (SIPP)](https://ipindia.gov.in/page-content/startups-intellectual-property-protection-sipp) | Facilitator fees for patent, design and trademark filings paid by the government        | DPIIT-recognised startups                                                                           | Via partner     | India              |
+| [NIDHI-PRAYAS 2.0](https://nidhi-prayas.org/)                                                                                                                  | Up to ₹20 lakh prototyping grant via PRAYAS Centres; up to ₹40 lakh via Advance Centres | Innovators or DPIIT startups ≤ 5 years old with turnover ≤ ₹1 crore                                 | Via partner     | India              |
+| [Biotechnology Ignition Grant (BIG)](https://birac.nic.in/big.php)                                                                                             | Up to ₹50 lakh grant-in-aid for up to 18 months                                         | Biotech startups and individuals in an incubator; calls open 1 January and 1 July                   | Apply online    | India              |
+| [MeitY SAMRIDH](https://msh.meity.gov.in/schemes/samridh)                                                                                                      | Up to ₹40 lakh investment, matched by accelerator or investor funding                   | IT-based startups selected into SAMRIDH accelerator cohorts                                         | Via accelerator | India              |
+| [MeitY TIDE 2.0](https://msh.meity.gov.in/schemes/tide)                                                                                                        | Up to ₹4 lakh (idea to PoC) and up to ₹7 lakh (prototype) grants                        | IT-based, DPIIT-recognised startups at TIDE 2.0 incubators                                          | Via partner     | India              |
+| [MeitY GENESIS](https://msh.meity.gov.in/schemes/genesis)                                                                                                      | ₹10 lakh to ₹1 crore investment and pilot funding                                       | Early-stage and deep-tech startups via implementing agencies; focus on Tier II/III cities           | Via partner     | India              |
+| [IndiaAI Compute Portal](https://compute.indiaai.gov.in/)                                                                                                      | Varies                                                                                  | DPIIT-recognised AI/ML startups with ₹50 lakh revenue or ₹1 crore funding; early-stage track        | Apply online    | India              |
+| [Innovations for Defence Excellence (iDEX)](https://idex.gov.in/)                                                                                              | Grants from ₹1.5 crore to ₹10 crore, depending on the challenge                         | DPIIT-recognised startups, MSMEs and individual innovators                                          | Apply online    | India              |
+| [IN-SPACe Seed Fund Scheme](https://www.inspace.gov.in/inspace?id=announcement_for_opportunities)                                                              | Grant of ₹1 crore, released on milestones                                               | DPIIT-recognised early-stage space-tech startups; calls announced periodically                      | Apply online    | India              |
+| [ELEVATE (Startup Karnataka)](https://elevate.startupkarnataka.in/)                                                                                            | Up to ₹50 lakh grant-in-aid; up to ₹1 crore under ELEVATE NxT (deep tech)               | Startups registered in Karnataka (winners elsewhere must relocate); calls open periodically         | Apply online    | India (Karnataka)  |
+| [KSUM Early Stage Funding Grants](https://startupmission.kerala.gov.in/schemes/early-stage-funding)                                                            | Idea grant up to ₹3 lakh; productisation up to ₹7 lakh; scale-up up to ₹15 lakh         | Startups at idea to growth stage, via Kerala Startup Mission calls                                  | Apply online    | India (Kerala)     |
+| [TANSEED](https://startuptn.in/)                                                                                                                               | Up to ₹10 lakh (₹15 lakh for women-led, rural, climate) for a 3% support stake          | Early-stage startups in Tamil Nadu                                                                  | Apply online    | India (Tamil Nadu) |
+| [SBIR/STTR (America's Seed Fund)](https://www.sbir.gov/about)                                                                                                  | Phase I up to $335,937; Phase II up to $2,239,578 without an SBA waiver                 | US small businesses responding to participating federal agency solicitations                        | Apply online    | US                 |
+| [EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en)                                                                       | Grant up to €2.5M plus equity investment of €1M–€10M                                    | Startups and SMEs established in EU Member States or Associated Countries                           | Apply online    | EU                 |
+| [Startup SG Founder](https://www.startupsg.gov.sg/programmes/4894/startup-sg-founder)                                                                          | S$20,000 to S$50,000 startup grant, co-matched 1:1                                      | First-time founders applying through an Accredited Mentor Partner                                   | Via partner     | Singapore          |
+| [Bourse French Tech](https://www.bpifrance.fr/catalogue-offres/bourse-french-tech)                                                                             | Grant up to €30,000 for a programme of up to 24 months                                  | SMEs (EU definition) starting a technology innovation project                                       | Apply online    | France             |
 
 ## Contributing
 
