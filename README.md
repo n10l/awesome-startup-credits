@@ -8,7 +8,7 @@
 
 > Free credits, perks and discounts startups can claim, with how much you get and who qualifies.
 
-<p align="center">Updated regularly · Last update 26 November 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 2 December 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
@@ -26,6 +26,7 @@
 - [Security & Compliance](#security--compliance)
 - [Perks Marketplaces](#perks-marketplaces)
 - [Government & Regional](#government--regional)
+- [Related](#related)
 
 ## Cloud
 
@@ -239,6 +240,10 @@
 | [EIC Accelerator](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en)                                                                       | Grant up to €2.5M plus equity investment of €1M–€10M                                    | Startups and SMEs established in EU Member States or Associated Countries                           | Apply online    | EU                 |
 | [Startup SG Founder](https://www.startupsg.gov.sg/programmes/4894/startup-sg-founder)                                                                          | S$20,000 to S$50,000 startup grant, co-matched 1:1                                      | First-time founders applying through an Accredited Mentor Partner                                   | Via partner     | Singapore          |
 | [Bourse French Tech](https://www.bpifrance.fr/catalogue-offres/bourse-french-tech)                                                                             | Grant up to €30,000 for a programme of up to 24 months                                  | SMEs (EU definition) starting a technology innovation project                                       | Apply online    | France             |
+
+## Related
+
+- [Awesome Future Engineer](https://github.com/n10l/awesome-future-engineer#readme) - What engineering students should learn in the AI era.
 
 ## Contributing
 
