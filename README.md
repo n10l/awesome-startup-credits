@@ -247,6 +247,7 @@
 - [Awesome Investing Careers](https://github.com/n10l/awesome-investing-careers#readme) - How to break into VC, private equity, hedge funds and public markets.
 - [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
 - [Awesome Future Engineer](https://github.com/n10l/awesome-future-engineer#readme) - What engineering students should learn in the AI era.
+- [Startup Credits by Investor](https://creditable.vc/startup-credits-by-investor) - Find programs that name a startup’s investor or accelerator and check each provider’s rules.
 
 ## Contributing
 
